@@ -87,7 +87,7 @@ jobs:
       - name: Send mail (mail command)
         run: |
           echo "${{ secrets.EMAIL }}"
-          echo "Github Actions done." | mail -s "Github Actions done." "${{ secrets.EMAIL }}"
+          echo "Github Actions done." | mail -s "wikipedia_adminuser done." "${{ secrets.EMAIL }}"
 
   deploy:
     needs: make_report_cron
